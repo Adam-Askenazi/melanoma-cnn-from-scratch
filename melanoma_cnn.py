@@ -11,3 +11,7 @@ print(arr.min())
 print(arr.max())
 print(len(files))
 print(files[:5])
+for name in files[:5]:
+    print(name)
+    path =os.path.join(folder, name)
+    print(path)
