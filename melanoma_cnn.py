@@ -5,3 +5,5 @@ arr = np.array(img)
 print(arr.shape)
 print(arr.min())
 print(arr.max())
+
+# testing auto-upload
