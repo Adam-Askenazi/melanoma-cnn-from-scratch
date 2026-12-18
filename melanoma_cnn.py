@@ -12,4 +12,7 @@ print(arr.max())
 images = []
 for name in files[:5]:
     path =os.path.join(folder, name)
-    print(path)
+    images.append(np.array(Image.open(path).resize((64,64))))
+
+print(len(images))
+print(images[0].shape)
