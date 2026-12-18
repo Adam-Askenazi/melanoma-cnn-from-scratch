@@ -1,0 +1,10 @@
+# Kaggle dataset (not mine, too big for GitHub)
+melanoma_cancer_dataset/
+
+# Mac and editor clutter
+.DS_Store
+
+# Saved data arrays (made later in Step 1)
+*.npz
+*.npy
+__pycache__/

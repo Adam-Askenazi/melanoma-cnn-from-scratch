@@ -1,0 +1,14 @@
+{
+    "python-envs.defaultEnvManager": "ms-python.python:conda",
+    "python-envs.defaultPackageManager": "ms-python.python:conda",
+
+    // Every time a .py file in this folder is saved, commit it and push it to GitHub.
+    "emeraldwalk.runonsave": {
+        "commands": [
+            {
+                "match": "\\.py$",
+                "cmd": "cd \"${workspaceFolder}\" && git add -A && (git diff --cached --quiet || (git commit -q -m \"Save ${fileBasename} ($(date '+%Y-%m-%d %H:%M'))\" && git push -q))"
+            }
+        ]
+    }
+}
