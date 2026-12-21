@@ -7,6 +7,6 @@ images = []
 for name in files:
     path =os.path.join(folder, name)
     images.append(np.array(Image.open(path).resize((64,64))))
+X = np.array(images)
+print(X.shape)
 
-print(len(images))
-print(images[0].shape)
