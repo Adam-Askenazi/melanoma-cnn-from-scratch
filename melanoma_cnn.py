@@ -19,5 +19,5 @@ X_malignant = load_folder("/Users/adamaskenazi/Desktop/melanoma/melanoma_cancer_
 y_benign = np.zeros(len(X_benign))
 y_malignant = np.ones(len(X_malignant))
 
-print("Benign images shape:", X_benign.shape)
-print("Malignant images shape:", X_malignant.shape)
+print(y_benign.shape)
+print(y_malignant.shape)
