@@ -9,4 +9,6 @@ for name in files:
     images.append(np.array(Image.open(path).resize((64,64))))
 X = np.array(images)
 print(X.shape)
-
+print(X.dtype)
+print(X.min())
+print(X.max())
