@@ -4,7 +4,7 @@ from PIL import Image
 folder = "/Users/adamaskenazi/Desktop/melanoma/melanoma_cancer_dataset/train/benign"
 files = os.listdir(folder)
 images = []
-for name in files[:5]:
+for name in files:
     path =os.path.join(folder, name)
     images.append(np.array(Image.open(path).resize((64,64))))
 
