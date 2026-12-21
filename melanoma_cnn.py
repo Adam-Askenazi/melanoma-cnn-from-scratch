@@ -13,8 +13,11 @@ def load_folder(folder):
     X = X.astype(np.float32) / 255
     return X
 
-X_benign = load_folder(folder)
+X_benign = load_folder("/Users/adamaskenazi/Desktop/melanoma/melanoma_cancer_dataset/train/benign")
 X_malignant = load_folder("/Users/adamaskenazi/Desktop/melanoma/melanoma_cancer_dataset/train/malignant")
 
-print("Benign shape:", X_benign.shape)
-print("Malignant shape:", X_malignant.shape)
+y_benign = np.zeros(len(X_benign))
+y_malignant = np.ones(len(X_malignant))
+
+print("Benign images shape:", X_benign.shape)
+print("Malignant images shape:", X_malignant.shape)
