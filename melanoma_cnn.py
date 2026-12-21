@@ -3,6 +3,7 @@ import os
 from PIL import Image
 folder = "/Users/adamaskenazi/Desktop/melanoma/melanoma_cancer_dataset/train/benign"
 
+# load images from folder and resize them to 64x64
 def load_folder(folder):
     images = []
     files = os.listdir(folder)
@@ -13,11 +14,14 @@ def load_folder(folder):
     X = X.astype(np.float32) / 255
     return X
 
+# create labels for benign and malignant images
 X_benign = load_folder("/Users/adamaskenazi/Desktop/melanoma/melanoma_cancer_dataset/train/benign")
 X_malignant = load_folder("/Users/adamaskenazi/Desktop/melanoma/melanoma_cancer_dataset/train/malignant")
-
 y_benign = np.zeros(len(X_benign))
 y_malignant = np.ones(len(X_malignant))
 
-print(y_benign.shape)
-print(y_malignant.shape)
+# combine benign and malignant images and labels
+X_train = np.concatenate([X_benign, X_malignant])
+y_train = np.concatenate([y_benign, y_malignant])
+print(X_train.shape)
+print(y_train.shape)
