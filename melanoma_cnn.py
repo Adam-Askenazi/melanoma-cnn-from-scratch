@@ -23,5 +23,9 @@ y_malignant = np.ones(len(X_malignant))
 # combine benign and malignant images and labels
 X_train = np.concatenate([X_benign, X_malignant])
 y_train = np.concatenate([y_benign, y_malignant])
-print(X_train.shape)
-print(y_train.shape)
+
+# shuffle the data
+order = np.random.permutation(len(X_train))
+X_train = X_train[order]
+y_train = y_train[order]
+print(y_train[:20])
