@@ -35,7 +35,15 @@ y_val = y_train[:1000]
 X_train = X_train[1000:]
 y_train= y_train[1000:]
 
-print(X_val.shape)
-print(y_val.shape)
-print(X_train.shape)
-print(y_train.shape)
+# create labels for bening and malignant test images
+X_test_benign = load_folder("/Users/adamaskenazi/Desktop/melanoma/melanoma_cancer_dataset/test/benign")
+X_test_malignant = load_folder("/Users/adamaskenazi/Desktop/melanoma/melanoma_cancer_dataset/test/malignant")
+y_test_benign = np.zeros(len(X_test_benign))
+y_test_malignant = np.ones(len(X_test_malignant))
+
+# combine benign and malignant test images and labels
+X_test = np.concatenate([X_test_benign, X_test_malignant])
+y_test = np.concatenate([y_test_benign, y_test_malignant])
+
+print(X_test.shape)
+print(y_test.shape)
