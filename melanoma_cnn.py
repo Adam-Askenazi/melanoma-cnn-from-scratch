@@ -28,4 +28,14 @@ y_train = np.concatenate([y_benign, y_malignant])
 order = np.random.permutation(len(X_train))
 X_train = X_train[order]
 y_train = y_train[order]
-print(y_train[:20])
+
+# split the data into training and validation sets
+X_val = X_train[:1000]
+y_val = y_train[:1000]
+X_train = X_train[1000:]
+y_train= y_train[1000:]
+
+print(X_val.shape)
+print(y_val.shape)
+print(X_train.shape)
+print(y_train.shape)
